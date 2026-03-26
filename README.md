@@ -1,14 +1,14 @@
-# Medical Q&A Chatbot 🩺💊
+# Medical Q&A Chatbot 
 
 A specialized medical question-answering assistant powered by the **MedQuAD Dataset**, semantic search using **SentenceTransformers**, and Named Entity Recognition (NER) using **HuggingFace Transformers**. The frontend is built with **Streamlit** for an intuitive, lightweight chat interface.
 
-## Features ✨
+## Features 
 
 * **Medical Q&A Retrieval:** Uses `faiss-cpu` and `sentence-transformers/all-MiniLM-L6-v2` to perform fast, semantic similarity searches against thousands of medical questions and provide relevant answers.
 * **Biomedical Entity Recognition:** Integrates `d4data/biomedical-ner-all` from HuggingFace to identify and tag medical entities (Symptoms, Diseases, Treatments) in the user's queries to add richer context.
 * **Modern Web UI:** A responsive Streamlit chat interface matching familiar LLM chat applications.
 
-## Project Structure 📁
+## Project Structure 
 
 ```text
 .
@@ -19,7 +19,7 @@ A specialized medical question-answering assistant powered by the **MedQuAD Data
 └── README.md            # Project documentation
 ```
 
-## Setup & Installation 🚀
+## Setup & Installation 
 
 ### 1. Clone the Dataset Repository
 First, clone the MedQuAD dataset into a `data/MedQuAD` folder:
@@ -40,7 +40,7 @@ python data_prep.py --max_pairs 15000
 ```
 *(You can increase `--max_pairs` to parse the entire dataset)*
 
-## Usage 💻
+## Usage 
 
 Start the Streamlit application:
 ```bash
