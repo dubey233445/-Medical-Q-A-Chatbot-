@@ -54,7 +54,7 @@ The application will launch in your default web browser (typically at `http://lo
 * *"How is Hypertension treated?"*
 * *"What is diabetes?"*
 
-## Acknowledgments 🙌
+## Acknowledgments 
 * [MedQuAD (Medical Question Answering Dataset)](https://github.com/abachaa/MedQuAD) by Asma Ben Abacha and Dina Demner-Fushman.
 * [SentenceTransformers](https://sbert.net/) for semantic embeddings.
 * [d4data/biomedical-ner-all](https://huggingface.co/d4data/biomedical-ner-all) for medical entity extraction.
